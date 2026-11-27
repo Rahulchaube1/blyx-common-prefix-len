@@ -1,0 +1,12 @@
+{
+  "common_prefix_len": {
+    "prefix": "common_prefix_len",
+    "body": "common_prefix_len(${1:left}, ${2:right})",
+    "description": "Common Prefix Len \u00b7 Find the length of the shared leading sequence of two numeric ID streams before producing a diff."
+  },
+  "Import common_prefix_len": {
+    "prefix": "use_common_prefix_len",
+    "body": "use vendor::common_prefix_len::common_prefix_len;",
+    "description": "Import the installed Common Prefix Len module"
+  }
+}
