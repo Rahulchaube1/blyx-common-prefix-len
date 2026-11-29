@@ -6,6 +6,9 @@ Find the length of the shared leading sequence of two numeric ID streams before 
 
 Sequence and table processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-common-prefix-len](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-common-prefix-len.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-common-prefix-len)
+
 ## Function
 
 ```blyx
